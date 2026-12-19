@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+*.db
+*.wal
+raft-node-*.json
+vault.json
+flags.json
+.env
+runs/

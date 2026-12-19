@@ -1,0 +1,14 @@
+{
+  "name": "sheetcraft",
+  "version": "1.0.0",
+  "description": "SheetCraft from scratch, no dependencies",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test"
+  }
+}
